@@ -1,13 +1,14 @@
+
 {
   "name": "network-monitor-dashboard",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Network Monitoring Dashboard",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Manisha Kumari",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
